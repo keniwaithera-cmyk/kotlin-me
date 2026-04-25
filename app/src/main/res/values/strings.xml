@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baraka Plaza</string>
+    <string name="app_tagline">Rent Management System</string>
+    <string name="login_title">Landlord Login</string>
+    <string name="register_tenant">Register New Tenant</string>
+    <string name="make_payment">Record Payment</string>
+    <string name="payment_history">Payment History</string>
+    <string name="tenant_list">All Tenants</string>
+    <string name="house_management">House Management</string>
+    <string name="tenant_portal">Tenant Self-Service</string>
+    <string name="send_reminders">Send Reminders</string>
+    <string name="baraka_plaza">BARAKA PLAZA</string>
+    <string name="currency">KSh</string>
+</resources>

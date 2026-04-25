@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary_green">#1B6B3A</color>
+    <color name="primary_green_dark">#134D2A</color>
+    <color name="primary_green_light">#2E9E56</color>
+    <color name="accent_gold">#D4A017</color>
+    <color name="accent_gold_light">#F0C040</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F5F7F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="splash_bg">#1B6B3A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A2B1A</color>
+    <color name="text_secondary">#5A7A5A</color>
+    <color name="text_hint">#9DB09D</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_active">#2E7D32</color>
+    <color name="status_inactive">#C62828</color>
+    <color name="status_pending">#E65100</color>
+
+    <!-- House Status -->
+    <color name="house_occupied_bg">#FFF3E0</color>
+    <color name="house_vacant_bg">#E8F5E9</color>
+
+    <!-- Payment Method Colors -->
+    <color name="mpesa_green">#00A651</color>
+    <color name="cash_blue">#1565C0</color>
+    <color name="paybill_purple">#6A1B9A</color>
+
+    <!-- Misc -->
+    <color name="divider">#E0E8E0</color>
+    <color name="ripple">#1A1B6B3A</color>
+    <color name="shadow">#20000000</color>
+</resources>

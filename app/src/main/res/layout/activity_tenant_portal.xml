@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <!-- Header -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp" app:cardElevation="4dp" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@color/primary_green" android:orientation="vertical" android:padding="20dp"
+                android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🏢" android:textSize="40sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="BARAKA PLAZA" android:textColor="@color/text_white"
+                    android:textSize="22sp" android:textStyle="bold" android:letterSpacing="0.1"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Tenant Self-Service Portal" android:textColor="#CCFFFFFF" android:textSize="13sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Lookup Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Enter your registered phone number to view your account details."
+                    android:textSize="14sp" android:textColor="@color/text_secondary" android:layout_marginBottom="12dp"/>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Your Phone Number" style="@style/InputField" android:layout_marginBottom="12dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPhone" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="phone"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <Button android:id="@+id/btnLookup" android:layout_width="match_parent"
+                    android:layout_height="52dp" android:text="🔍 FIND MY ACCOUNT"
+                    style="@style/PrimaryButton"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Tenant Info (shown after lookup) -->
+        <LinearLayout android:id="@+id/layoutTenantInfo"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp" app:cardElevation="3dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:id="@+id/tvTenantName" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Welcome!"
+                        android:textSize="20sp" android:textStyle="bold" android:textColor="@color/primary_green"
+                        android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvHouseNo" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="House: —"
+                        android:textSize="15sp" android:textColor="@color/text_primary"/>
+                    <TextView android:id="@+id/tvRentAmount" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Monthly Rent: —"
+                        android:textSize="15sp" android:textColor="@color/status_inactive" android:textStyle="bold"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp" app:cardElevation="3dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="HOW TO PAY YOUR RENT" style="@style/SectionHeader" android:layout_marginBottom="12dp"/>
+                    <TextView android:id="@+id/tvMpesaNo" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="📱 M-Pesa: —"
+                        android:textSize="14sp" android:textColor="@color/mpesa_green" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvPaybill" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="🏦 Paybill: —"
+                        android:textSize="14sp" android:textColor="@color/paybill_purple" android:textStyle="bold" android:layout_marginTop="6dp"/>
+                    <TextView android:id="@+id/tvAccountNo" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Account: —"
+                        android:textSize="13sp" android:textColor="@color/text_secondary"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="⏰ Rent is due by the 5th of every month."
+                        android:textSize="13sp" android:textColor="@color/status_pending"
+                        android:layout_marginTop="10dp" android:background="#FFF3E0" android:padding="8dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="8dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="MY PAYMENT HISTORY"
+                    style="@style/SectionHeader"/>
+                <TextView android:id="@+id/tvPaymentCount" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0 records"
+                    android:textSize="12sp" android:textColor="@color/text_secondary"/>
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerPayments"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

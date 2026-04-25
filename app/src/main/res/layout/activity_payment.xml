@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp" app:cardElevation="4dp" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@color/primary_green" android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="💳 Record Rent Payment" android:textColor="@color/text_white"
+                    android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="BARAKA PLAZA" android:textColor="#CCFFFFFF" android:textSize="13sp" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Tenant Selection -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="SELECT TENANT" style="@style/SectionHeader" android:layout_marginBottom="12dp"/>
+                <Spinner android:id="@+id/spinnerTenant" android:layout_width="match_parent"
+                    android:layout_height="52dp" android:background="@drawable/spinner_background" android:padding="8dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginTop="10dp">
+                    <TextView android:id="@+id/tvHouseNo" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="House: —" android:textStyle="bold"
+                        android:textColor="@color/primary_green" android:textSize="14sp"/>
+                    <TextView android:id="@+id/tvRentDue" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Rent Due: —" android:textStyle="bold"
+                        android:textColor="@color/status_inactive" android:textSize="14sp" android:gravity="end"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Payment Method Selection -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PAYMENT METHOD" style="@style/SectionHeader" android:layout_marginBottom="12dp"/>
+
+                <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/rbMpesa" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="M-PESA" android:checked="true"
+                        android:buttonTint="@color/mpesa_green" android:textColor="@color/mpesa_green" android:textStyle="bold"/>
+                    <RadioButton android:id="@+id/rbCash" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="CASH"
+                        android:buttonTint="@color/cash_blue" android:textColor="@color/cash_blue" android:textStyle="bold"/>
+                    <RadioButton android:id="@+id/rbPaybill" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="PAYBILL"
+                        android:buttonTint="@color/paybill_purple" android:textColor="@color/paybill_purple" android:textStyle="bold"/>
+                </RadioGroup>
+
+                <!-- M-PESA Card -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardMpesa"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    app:cardCornerRadius="10dp" android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="@color/primary_green">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="14dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="📱 M-PESA PAYMENT" android:textColor="@color/text_white"
+                            android:textStyle="bold" android:textSize="13sp"/>
+                        <TextView android:id="@+id/tvLandlordMpesa" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="M-Pesa No: Loading..."
+                            android:textColor="#CCFFFFFF" android:textSize="13sp" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Paybill Card -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardPaybill"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    app:cardCornerRadius="10dp" android:layout_marginTop="8dp"
+                    app:cardBackgroundColor="@color/card_background">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="14dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🏦 PAYBILL DETAILS" android:textColor="@color/paybill_purple"
+                            android:textStyle="bold" android:textSize="13sp"/>
+                        <TextView android:id="@+id/tvPaybillNo" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="Paybill: —"
+                            android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                        <TextView android:id="@+id/tvAccountNo" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="Account: —"
+                            android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Cash Card -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardCash"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    app:cardCornerRadius="10dp" android:layout_marginTop="8dp"
+                    app:cardBackgroundColor="@color/card_background">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="14dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="💵 CASH PAYMENT" android:textColor="@color/cash_blue"
+                            android:textStyle="bold" android:textSize="13sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Hand payment directly to landlord. A receipt will be generated."
+                            android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Amount & Confirmation -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp" android:layout_marginBottom="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PAYMENT DETAILS" style="@style/SectionHeader" android:layout_marginBottom="12dp"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Amount (KSh) *" style="@style/InputField" android:layout_marginBottom="12dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etAmount" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="numberDecimal"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- M-PESA code input (shown conditionally) -->
+                <LinearLayout android:id="@+id/layoutMpesaDetails"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="M-Pesa Transaction Code *" style="@style/InputField"
+                        android:layout_marginBottom="12dp">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etMpesaCode" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:inputType="textCapCharacters"
+                            android:hint="e.g. QDE1234XYZ"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+
+                <!-- Paybill details (shown conditionally) -->
+                <LinearLayout android:id="@+id/layoutPaybillDetails"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:visibility="gone">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="After paying via Paybill, enter the M-Pesa code below:"
+                        android:textSize="12sp" android:textColor="@color/text_secondary" android:layout_marginBottom="8dp"/>
+                </LinearLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Notes (optional)" style="@style/InputField">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etNotes" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="textMultiLine" android:lines="2"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/btnConfirmPayment"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✅ CONFIRM PAYMENT"
+            style="@style/PrimaryButton"
+            android:layout_marginBottom="24dp"/>
+    </LinearLayout>
+</ScrollView>
